@@ -1,0 +1,12 @@
+{
+  "commit": "c46583b86bed573c4ff30685dae59874f124e664",
+  "builtAt": "2026-03-20T04:19:53.382Z",
+  "binaries": {
+    "llama-cli": "/Users/nexusone/project/ocr_client/Task/DocMind/runtime/llama.cpp/bin/llama-cli",
+    "llama-embedding": "/Users/nexusone/project/ocr_client/Task/DocMind/runtime/llama.cpp/bin/llama-embedding",
+    "llama-server": "/Users/nexusone/project/ocr_client/Task/DocMind/runtime/llama.cpp/bin/llama-server",
+    "llama-mtmd-cli": "/Users/nexusone/project/ocr_client/Task/DocMind/runtime/llama.cpp/bin/llama-mtmd-cli",
+    "llama-llava-cli": "/Users/nexusone/project/ocr_client/Task/DocMind/runtime/llama.cpp/bin/llama-llava-cli",
+    "llama-minicpmv-cli": "/Users/nexusone/project/ocr_client/Task/DocMind/runtime/llama.cpp/bin/llama-minicpmv-cli"
+  }
+}

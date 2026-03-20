@@ -1,0 +1,7 @@
+node_modules/
+out/
+dist/
+.DS_Store
+*.log
+runtime/llama.cpp/build/
+runtime/llama.cpp/source/

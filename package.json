@@ -5,6 +5,10 @@
   "main": "./out/main/index.js",
   "author": "DocMind Team",
   "homepage": "https://github.com/docmind/docmind",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nexusonelw/doc_mind.git"
+  },
   "scripts": {
     "dev": "electron-vite dev",
     "build": "electron-vite build",
@@ -13,6 +17,11 @@
     "build:win": "npm run build && electron-builder --win --x64",
     "build:mac": "npm run build && electron-builder --mac --arm64 --x64",
     "build:linux": "npm run build && electron-builder --linux --x64",
+    "release:win": "npm run build && electron-builder --win --x64 --publish always",
+    "release:mac": "npm run build && electron-builder --mac --arm64 --x64 --publish always",
+    "release:linux": "npm run build && electron-builder --linux --x64 --publish always",
+    "release:version": "semantic-release",
+    "release:local": "bash scripts/release-local.sh",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage"
@@ -48,6 +57,14 @@
     "electron-builder": "^25.1.8",
     "electron-vite": "^2.3.0",
     "jest": "^30.3.0",
+    "semantic-release": "^24.2.3",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/github": "^11.0.6",
+    "@semantic-release/npm": "^12.0.2",
+    "@semantic-release/release-notes-generator": "^14.1.0",
+    "conventional-changelog-conventionalcommits": "^8.0.0",
     "ts-jest": "^29.4.6",
     "typescript": "^5.7.3",
     "vite": "^5.4.11"
@@ -59,6 +76,14 @@
       "buildResources": "build",
       "output": "dist"
     },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "nexusonelw",
+        "repo": "doc_mind",
+        "releaseType": "release"
+      }
+    ],
     "files": [
       "out/**/*"
     ],

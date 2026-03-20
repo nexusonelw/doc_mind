@@ -5,3 +5,4 @@ dist/
 *.log
 runtime/llama.cpp/build/
 runtime/llama.cpp/source/
+build/icon.iconset/
